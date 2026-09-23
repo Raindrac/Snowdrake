@@ -1,0 +1,152 @@
+{ inputs, config, pkgs, ... }:
+
+{
+ 	imports = [
+ 		"${inputs.disko}/module.nix"
+ 		./hardware-configuration.nix
+ 		./disko-configuration.nix
+	];
+
+#----- SYSTEM CONFIGURATION
+	nixpkgs.config.allowUnfree = true;
+	nix.settings.experimental-features = [ "nix-command" "flakes" ];
+
+	#--- Boot, Network and Security
+	boot = {
+		loader = {
+			systemd-boot.enable = true;
+			efi.canTouchEfiVariables = true;
+		};
+		initrd = {
+			verbose = false;
+			kernelModules = [ "amdgpu" ];
+		};
+		plymouth = {
+			enable = true;
+		};
+		consoleLogLevel = 3;
+		kernelPackages = pkgs.linuxPackages_latest;
+		kernelParams = [
+			"quiet"
+			"splash"
+			"udev.log_level=3"
+			"amdgpu.sg_display=0"
+			"systemd.show_status=auto"
+		];
+		loader.timeout = 0;
+	};
+
+	networking = {
+		hostName = "Porygon";
+		networkmanager.enable = true;
+	};
+
+	security = {
+		rtkit.enable = true;
+	};
+
+	#--- Hardware
+	hardware = {
+		graphics = {
+			enable = true;
+			enable32Bit = true;
+			extraPackages = with pkgs; [
+				libglvnd
+			];
+		};
+		
+		enableRedistributableFirmware = true;
+		cpu.amd.updateMicrocode = true;
+	};
+	
+	#--- Nix Services
+	services = {
+		printing.enable = true;
+		gvfs.enable = true;
+		gnome.gnome-keyring.enable = true;
+
+		pipewire = {
+			enable = true;
+			alsa.enable = true;
+			# Suggested by the NixOS wiki, but is this necessary on a 64-bit system?
+			alsa.support32Bit = true;
+			pulse.enable = true;
+		};
+
+		displayManager.gdm = {
+			enable = true;
+		};
+		
+		desktopManager.gnome = {
+			enable = true;
+		};
+
+		gnome = {
+			core-apps.enable = true;
+			core-developer-tools.enable = false;
+			games.enable = false;
+		};
+
+		flatpak = {
+			enable = true;
+			packages = [
+				"io.github.fabrialberio.pinapp"
+			];
+		};
+	};
+
+	xdg.portal = {
+		enable = true;
+		extraPortals = with pkgs; [
+			xdg-desktop-portal-gtk
+		];
+	};
+
+#----- SYSTEM PACKAGES
+	#--- Declare packages
+	environment.systemPackages = with pkgs; [
+		#- Core
+		ghostty xwayland-satellite bazaar
+
+		#- CLI
+		fastfetch tldr starship git
+
+		#- Other
+		steam
+
+		#- Themes
+		morewaita-icon-theme
+	];
+
+	programs = {
+		zsh.enable = true;
+	};
+
+#----- USER CONFIGURATION
+	time.timeZone = "America/New_York";
+	i18n.defaultLocale = "en_US.UTF-8";
+
+	i18n.extraLocaleSettings = {
+		LC_ADDRESS = "en_US.UTF-8";
+		LC_IDENTIFICATION = "en_US.UTF-8";
+		LC_MEASUREMENT = "en_US.UTF-8";
+		LC_MONETARY = "en_US.UTF-8";
+		LC_NAME = "en_US.UTF-8";
+		LC_NUMERIC = "en_US.UTF-8";
+		LC_PAPER = "en_US.UTF-8";
+		LC_TELEPHONE = "en_US.UTF-8";
+		LC_TIME = "en_US.UTF-8";
+	};
+
+	users.users.Raindrop = {
+		isNormalUser = true;
+		description = "Raindrop";
+		extraGroups = [ "networkmanager" "wheel" ];
+		packages = with pkgs; [
+		];
+	};
+
+#----- VERSIONING
+	# Don't touch this after installation
+	system.stateVersion = "26.05";
+}
