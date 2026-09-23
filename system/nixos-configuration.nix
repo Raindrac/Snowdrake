@@ -90,7 +90,32 @@
 		flatpak = {
 			enable = true;
 			packages = [
+				#- Web
+				"com.discordapp.Discord"
+				
+				#- Utilities
+				"io.github.alainm23.planify"
+				"org.gnome.Maps"
+				"org.gnome.Calculator"
+				
+				#- System
+				"net.nokyan.Resources"
+				
+				#- File Viewers
+				"io.github.nokse22.Exhibit"
+				"io.github.diegopvlk.Cine"
+				"org.gnome.Loupe"
+				"org.gnome.Decibels"
+				"org.gnome.TextEditor"
+				"org.gnome.SimpleScan"
+				"org.gnome.Characters"
+				"org.gnome.font-viewer"
+				"org.gnome.baobab"
+				
+				#- Configuration
+				"ca.desrt.dconf-editor"
 				"io.github.fabrialberio.pinapp"
+				"io.github.flattool.Ignition"
 			];
 		};
 	};
@@ -104,19 +129,28 @@
 
 #----- SYSTEM PACKAGES
 	#--- Declare packages
-	environment.systemPackages = with pkgs; [
-		#- Core
-		ghostty xwayland-satellite bazaar
+	environment = {
+		gnome.excludePackages = with pkgs; [
+			snapshot
+			gnome-text-editor gnome-music gnome-maps gnome-calculator gnome-connections gnome-characters decibels gnome-system-monitor gnome-font-viewer gnome-console
+			showtime loupe simple-scan papers seahorse
+			gnome-tour yelp 
+		];
+		
+		systemPackages = with pkgs; [
+			#- Core
+			ghostty xwayland-satellite bazaar
 
-		#- CLI
-		fastfetch tldr starship git
+			#- CLI
+			fastfetch tldr starship git
 
-		#- Other
-		steam
+			#- Other
+			steam
 
-		#- Themes
-		morewaita-icon-theme
-	];
+			#- Themes
+			morewaita-icon-theme
+		];
+	};
 
 	programs = {
 		zsh.enable = true;
