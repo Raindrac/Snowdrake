@@ -139,7 +139,7 @@
 		
 		systemPackages = with pkgs; [
 			#- Core
-			ghostty xwayland-satellite bazaar
+			ghostty xwayland-satellite
 
 			#- CLI
 			fastfetch tldr starship git
