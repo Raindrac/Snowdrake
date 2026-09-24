@@ -90,18 +90,11 @@
 		flatpak = {
 			enable = true;
 			packages = [
-				#- Web
 				"com.discordapp.Discord"
-				
-				#- Utilities
 				"io.github.alainm23.planify"
 				"org.gnome.Maps"
 				"org.gnome.Calculator"
-				
-				#- System
 				"net.nokyan.Resources"
-				
-				#- File Viewers
 				"io.github.nokse22.Exhibit"
 				"io.github.diegopvlk.Cine"
 				"org.gnome.Loupe"
@@ -117,8 +110,11 @@
 				"org.gnome.Logs"
 				"org.gnome.Weather"
 				"com.github.neithern.g4music"
-				
-				#- Configuration
+				"org.gnome.World.Secrets"
+				"io.github.mpobaschnig.Vaults"
+				"org.mozilla.firefox"
+				"org.gnome.gitlab.YaLTeR.VideoTrimmer"
+				"com.github.PintaProject.Pinta"
 				"ca.desrt.dconf-editor"
 				"io.github.fabrialberio.pinapp"
 				"io.github.flattool.Ignition"
@@ -139,7 +135,7 @@
 		gnome.excludePackages = with pkgs; [
 			snapshot
 			gnome-text-editor gnome-music gnome-maps gnome-calculator gnome-connections gnome-characters decibels gnome-system-monitor gnome-font-viewer gnome-console gnome-calendar gnome-clocks gnome-contacts gnome-logs gnome-weather
-			showtime loupe simple-scan papers seahorse
+			showtime loupe simple-scan papers seahorse epiphany
 			gnome-tour yelp
 		];
 		
