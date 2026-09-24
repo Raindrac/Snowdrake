@@ -12,7 +12,7 @@
 	outputs = { self, nixpkgs, nix-flatpak, home-manager, ... } @ inputs:
 	{
 		nixosConfigurations = {
-			Porygon = nixpkgs.lib.nixosSystem {
+			Carracosta = nixpkgs.lib.nixosSystem {
 				specialArgs = {inherit inputs;};
 				modules = [
 					nix-flatpak.nixosModules.nix-flatpak

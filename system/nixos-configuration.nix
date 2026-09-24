@@ -37,7 +37,7 @@
 	};
 
 	networking = {
-		hostName = "Porygon";
+		hostName = "Carracosta";
 		networkmanager.enable = true;
 	};
 
