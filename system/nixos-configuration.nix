@@ -148,7 +148,7 @@
 			ghostty xwayland-satellite
 
 			#- CLI
-			fastfetch tldr starship git
+			fastfetch tldr starship git zip
 
 			#- Other
 			steam
