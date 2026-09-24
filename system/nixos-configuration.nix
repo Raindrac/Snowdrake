@@ -168,7 +168,18 @@
 	};
 
 	programs = {
-		zsh.enable = true;
+		zsh = {
+			enable = true;
+			enableCompletion = true;
+			syntaxHighlighting.enable = true;
+			autosuggestions = {
+				enable = true;
+				strategy = [ "history" "completion" ];
+			};
+		};
+		atuin = {
+			enable = true;
+		};
 	};
 
 #----- USER CONFIGURATION
