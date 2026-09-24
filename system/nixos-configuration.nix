@@ -111,6 +111,11 @@
 				"org.gnome.Characters"
 				"org.gnome.font-viewer"
 				"org.gnome.baobab"
+				"org.gnome.Calendar"
+				"org.gnome.clocks"
+				"org.gnome.Contacts"
+				"org.gnome.Logs"
+				"org.gnome.Weather"
 				
 				#- Configuration
 				"ca.desrt.dconf-editor"
@@ -132,9 +137,9 @@
 	environment = {
 		gnome.excludePackages = with pkgs; [
 			snapshot
-			gnome-text-editor gnome-music gnome-maps gnome-calculator gnome-connections gnome-characters decibels gnome-system-monitor gnome-font-viewer gnome-console
+			gnome-text-editor gnome-music gnome-maps gnome-calculator gnome-connections gnome-characters decibels gnome-system-monitor gnome-font-viewer gnome-console gnome-calendar gnome-clocks gnome-contacts gnome-logs gnome-weather
 			showtime loupe simple-scan papers seahorse
-			gnome-tour yelp 
+			gnome-tour yelp
 		];
 		
 		systemPackages = with pkgs; [
@@ -149,6 +154,15 @@
 
 			#- Themes
 			morewaita-icon-theme
+			
+			#- GNOME Extensions
+			gnomeExtensions.hot-edge
+			gnomeExtensions.rounded-window-corners-reborn
+			gnomeExtensions.vitals
+			gnomeExtensions.night-theme-switcher
+			gnomeExtensions.weather-or-not
+			gnomeExtensions.panel-corners
+			gnomeExtensions.mpris-label
 		];
 	};
 
