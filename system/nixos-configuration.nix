@@ -116,6 +116,7 @@
 				"org.gnome.Contacts"
 				"org.gnome.Logs"
 				"org.gnome.Weather"
+				"com.github.neithern.g4music"
 				
 				#- Configuration
 				"ca.desrt.dconf-editor"
