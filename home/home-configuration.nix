@@ -25,4 +25,10 @@ with lib.hm.gvariant;
 			always-show-log-out = true;
 		};
 	};
+	
+	services = {
+		rescrobbled = {
+			enable = true;
+		};
+	};
 }
