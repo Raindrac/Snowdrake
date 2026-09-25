@@ -6,8 +6,9 @@ with lib.hm.gvariant;
 	home.homeDirectory = "/home/Raindrop";
 	home.stateVersion = "26.05";
 
-#----- GNOME DCONF CONFIGURATION
+#----- DCONF CONFIGURATION
 	dconf.settings = {
+		#-- GNOME
 		"org/gnome/desktop/interface" = {
 			font-antialiasing = "rgba";
 			font-hinting = "medium";
@@ -23,6 +24,33 @@ with lib.hm.gvariant;
 		};
 		"org/gnome/shell" = {
 			always-show-log-out = true;
+		};
+		"org/gnome/system/location" = {
+			enabled = true;
+		};
+		"org/gnome/TextEditor" = {
+			restore-session = true;
+			tab-width = 4;
+		};
+		
+		#-- Extensions
+		"org/gnome/shell/extensions/nightthemeswitcher/commands" = {
+			sunrise = "gsettings set org.gnome.desktop.interface cursor-theme 'Bibata-Modern-Classic'";
+			sunset = "gsettings set org.gnome.desktop.interface cursor-theme 'Bibata-Modern-Ice'";
+		};
+		"org/gnome/shell/extensions/nightthemeswitcher/time" = {
+			manual-schedule = false;
+		};
+		"org/gnome/shell/extensions/medialine" = {
+			max-text-width = 450;
+			panel-index = 2;
+			panel-position = "left";
+		};
+		"org/gnome/shell/extensions/vitals" = {
+			hot-sensors = [ "_memory_usage_" "_processor_usage_" "__temperature_max__" ];
+		};
+		"org/gnome/shell/extensions/weatherornot" = {
+			position = "left";
 		};
 	};
 	

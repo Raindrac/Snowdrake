@@ -99,7 +99,6 @@
 				"io.github.diegopvlk.Cine"
 				"org.gnome.Loupe"
 				"org.gnome.Decibels"
-				"org.gnome.TextEditor"
 				"org.gnome.SimpleScan"
 				"org.gnome.Characters"
 				"org.gnome.font-viewer"
@@ -133,7 +132,7 @@
 	environment = {
 		gnome.excludePackages = with pkgs; [
 			snapshot
-			gnome-text-editor gnome-music gnome-maps gnome-calculator gnome-connections gnome-characters decibels gnome-system-monitor gnome-font-viewer gnome-console gnome-calendar gnome-clocks gnome-contacts gnome-logs gnome-weather
+			gnome-music gnome-maps gnome-calculator gnome-connections gnome-characters decibels gnome-system-monitor gnome-font-viewer gnome-console gnome-calendar gnome-clocks gnome-contacts gnome-logs gnome-weather
 			showtime loupe simple-scan papers seahorse epiphany
 			gnome-tour yelp
 		];
@@ -274,6 +273,7 @@
 		description = "Raindrop";
 		extraGroups = [ "networkmanager" "wheel" ];
 		packages = with pkgs; [
+			bibata-cursors
 		];
 		shell = pkgs.zsh;
 	};
