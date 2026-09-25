@@ -14,6 +14,7 @@ with lib.hm.gvariant;
 			font-hinting = "medium";
 			clock-format = "12h";
 			cursor-size = 32;
+			enable-hot-corners = false;
 		};
 		"org/gnome/desktop/peripherals/mouse" = {
 			natural-scroll = true;
