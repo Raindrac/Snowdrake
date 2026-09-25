@@ -4,7 +4,7 @@ with lib.hm.gvariant;
 {
 	home.username = "Raindrop";
 	home.homeDirectory = "/home/Raindrop";
-	home.stateVersion = "26.05";
+	home.stateVersion = "26.05"; # Don't touch this unless necessary
 
 #----- DCONF CONFIGURATION
 	dconf.settings = {

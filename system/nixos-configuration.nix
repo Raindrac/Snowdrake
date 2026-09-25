@@ -279,6 +279,5 @@
 	};
 
 #----- VERSIONING
-	# Don't touch this after installation
-	system.stateVersion = "26.05";
+	system.stateVersion = "26.05"; # Don't touch this unless necessary
 }
