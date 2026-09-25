@@ -12,6 +12,7 @@ with lib.hm.gvariant;
 		"org/gnome/desktop/interface" = {
 			font-antialiasing = "rgba";
 			font-hinting = "medium";
+			clock-format = "12h";
 			cursor-size = 32;
 		};
 		"org/gnome/desktop/peripherals/mouse" = {
