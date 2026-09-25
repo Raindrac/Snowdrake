@@ -8,7 +8,17 @@
 	];
 
 #----- SYSTEM CONFIGURATION
-	nixpkgs.config.allowUnfree = true;
+	nixpkgs = {
+		config.allowUnfree = true;
+		#--- TEMPORARY: Workaround for https://github.com/NixOS/nixpkgs/pull/555938
+		overlays = [
+			(final: prev: {
+				nautilus = prev.nautilus.overrideAttrs (old: {
+					buildInputs = (old.buildInputs or [ ]) ++ [ final.glycin-loaders ];
+				});
+			})
+		];
+	};
 	nix.settings.experimental-features = [ "nix-command" "flakes" ];
 
 	#--- Boot, Network and Security
