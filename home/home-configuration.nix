@@ -100,5 +100,8 @@ with lib.hm.gvariant;
 				bindkey $'\e[1;2C' vi-forward-blank-word    # Shift-Right
 			'';
 		};
+		atuin = {
+			enable = true;
+		};
 	};
 }

@@ -257,9 +257,6 @@
 				strategy = [ "history" "completion" ];
 			};
 		};
-		atuin = {
-			enable = true;
-		};
 	};
 
 #----- USER CONFIGURATION
