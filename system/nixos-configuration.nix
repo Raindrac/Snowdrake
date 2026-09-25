@@ -167,6 +167,7 @@
 			gnomeExtensions.night-theme-switcher
 			gnomeExtensions.weather-or-not
 			gnomeExtensions.panel-corners
+			gnomeExtensions.caffeine
 		];
 	};
 
