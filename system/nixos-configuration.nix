@@ -127,6 +127,7 @@
 				"ca.desrt.dconf-editor"
 				"io.github.fabrialberio.pinapp"
 				"io.github.flattool.Ignition"
+				"io.github.tanaybhomia.Whisp"
 			];
 		};
 	};
