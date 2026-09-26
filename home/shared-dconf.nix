@@ -26,7 +26,13 @@ with lib.hm.gvariant;
 			enabled = true;
 		};
 		"org/gnome/TextEditor" = {
-			restore-session = true;
+			discover-settings = true;
+			highlight-current-line = true;
+			indent-width = -1;
+			restore-session = false;
+			right-margin-position = 100;
+			show-line-numbers = true;
+			show-right-margin = true;
 			tab-width = 4;
 		};
 		
