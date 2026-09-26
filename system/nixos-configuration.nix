@@ -92,6 +92,15 @@
 			enable = true;
 		};
 
+		udev = {
+			extraRules = ''
+				# Keychron HIDRaw access
+				SUBSYSTEM=="hidraw", SUBSYSTEMS=="usb", ATTRS{idVendor}=="3434", MODE="0660", TAG+="uaccess"
+				# STMicroelectronics fallback
+				SUBSYSTEM=="usb", ATTRS{idVendor}=="0483", ATTRS{idProduct}=="df11", MODE="0660", TAG+="uaccess"
+			'';
+		};
+		
 		gnome = {
 			core-apps.enable = true;
 			core-developer-tools.enable = false;
