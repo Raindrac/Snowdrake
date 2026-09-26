@@ -8,6 +8,7 @@ with lib.hm.gvariant;
 			font-antialiasing = "rgba";
 			font-hinting = "medium";
 			clock-format = "12h";
+			icon-theme = "MoreWaita";
 			cursor-size = 32;
 			enable-hot-corners = false;
 		};
