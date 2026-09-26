@@ -138,7 +138,7 @@
 			ghostty xwayland-satellite
 
 			#- CLI
-			fastfetch tldr starship git zip resources baobab
+			fastfetch tldr starship git zip resources baobab sl
 
 			#- Themes
 			morewaita-icon-theme
