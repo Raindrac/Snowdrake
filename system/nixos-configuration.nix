@@ -125,8 +125,6 @@
 				"org.gnome.gitlab.YaLTeR.VideoTrimmer"
 				"com.github.PintaProject.Pinta"
 				"ca.desrt.dconf-editor"
-				"io.github.fabrialberio.pinapp"
-				"io.github.flattool.Ignition"
 				"io.github.tanaybhomia.Whisp"
 			];
 		};
