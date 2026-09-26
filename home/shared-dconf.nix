@@ -12,9 +12,6 @@ with lib.hm.gvariant;
 			cursor-size = 32;
 			enable-hot-corners = false;
 		};
-		"org/gnome/desktop/peripherals/mouse" = {
-			natural-scroll = true;
-		};
 		"org/gnome/nautilus/preferences" = {
 			click-policy = "single";
 			show-create-link = true;
