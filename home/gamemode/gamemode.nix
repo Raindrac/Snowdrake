@@ -11,6 +11,12 @@ with lib.hm.gvariant;
 	home.stateVersion = "26.05"; # Don't touch this unless necessary
 	
 	home.packages = with pkgs; [
-		steam gamescope mangohud protonplus
+		(steam.override {
+			extraArgs = "-pipewire";
+			extraProfile = ''
+			export LD_PRELOAD="${pkgs.pkgsi686Linux.extest}/lib/libextest.so:$LD_PRELOAD"
+			'';
+		})
+		gamescope mangohud protonplus
 	];
 }

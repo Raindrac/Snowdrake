@@ -64,9 +64,10 @@
 				libglvnd
 			];
 		};
-		
 		enableRedistributableFirmware = true;
 		cpu.amd.updateMicrocode = true;
+		uinput.enable = true;
+		steam-hardware.enable = true;
 	};
 	
 	#--- Nix Services
@@ -96,7 +97,7 @@
 			core-developer-tools.enable = false;
 			games.enable = false;
 		};
-
+		
 		flatpak = {
 			enable = true;
 			packages = [
