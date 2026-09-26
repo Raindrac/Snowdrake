@@ -52,6 +52,7 @@ with lib.hm.gvariant;
 		};
 		"org/gnome/shell/extensions/vitals" = {
 			hot-sensors = [ "_memory_usage_" "_processor_usage_" "__temperature_max__" ];
+			fixed-widths = false;
 		};
 		"org/gnome/shell/extensions/weatherornot" = {
 			position = "left";
