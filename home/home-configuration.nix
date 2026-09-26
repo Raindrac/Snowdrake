@@ -13,6 +13,7 @@
 			./shell.nix
 			./shared-dconf.nix
 			./hidden-icons.nix
+			./systemd-units.nix
 		];
 		
 		users = {
