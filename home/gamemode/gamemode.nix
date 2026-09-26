@@ -1,9 +1,8 @@
-{ config, lib, pkgs, ... }:
+{ pkgs, ... }:
 
-with lib.hm.gvariant;
 {
  	imports = [
- 		./dconf.nix
+ 		./dconf-gamemode.nix
 	];
 
 	home.username = "Gaming";

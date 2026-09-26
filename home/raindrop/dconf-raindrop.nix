@@ -1,8 +1,3 @@
-# THIS ONE IS RAINDROP
-
-{ config, lib, pkgs, ... }:
-
-with lib.hm.gvariant;
 {
 	dconf.settings = {
 #----- GNOME CONFIGURATION

@@ -1,6 +1,3 @@
-{ config, lib, pkgs, ... }:
-
-with lib.hm.gvariant;
 {
 	xdg.desktopEntries = {
 		cups = {

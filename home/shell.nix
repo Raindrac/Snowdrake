@@ -1,6 +1,5 @@
-{ config, lib, pkgs, ... }:
+{ lib, ... }:
 
-with lib.hm.gvariant;
 {
 	programs = {
 		zsh = {

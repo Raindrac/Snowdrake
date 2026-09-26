@@ -1,0 +1,79 @@
+{ pkgs, ... }:
+
+{
+	nixpkgs = {
+		config.allowUnfree = true;
+		#--- TEMPORARY: Workaround for https://github.com/NixOS/nixpkgs/pull/555938
+		overlays = [
+			(final: prev: {
+				nautilus = prev.nautilus.overrideAttrs (old: {
+					buildInputs = (old.buildInputs or [ ]) ++ [ final.glycin-loaders ];
+				});
+			})
+		];
+	};
+	
+	services = {
+		gnome = {
+			core-apps.enable = true;
+			core-developer-tools.enable = false;
+			games.enable = false;
+		};
+		
+		flatpak = {
+			enable = true;
+			packages = [
+				"com.discordapp.Discord"
+				"io.github.alainm23.planify"
+				"io.github.nokse22.Exhibit"
+				"io.github.diegopvlk.Cine"
+				"com.github.neithern.g4music"
+				"org.gnome.World.Secrets"
+				"io.github.mpobaschnig.Vaults"
+				"org.gnome.gitlab.YaLTeR.VideoTrimmer"
+				"com.github.PintaProject.Pinta"
+				"ca.desrt.dconf-editor"
+				"io.github.tanaybhomia.Whisp"
+			];
+		};
+	};
+	
+	environment = {
+		gnome.excludePackages = with pkgs; [
+			snapshot
+			gnome-music gnome-connections gnome-system-monitor gnome-console
+			showtime seahorse epiphany
+			gnome-tour yelp
+		];
+		
+		systemPackages = with pkgs; [
+			#- Core
+			ghostty xwayland-satellite
+
+			#- CLI
+			fastfetch tldr starship git zip resources baobab sl
+
+			#- Themes
+			morewaita-icon-theme
+			
+			#- GNOME Extensions
+			gnomeExtensions.vitals
+			gnomeExtensions.weather-or-not
+			gnomeExtensions.panel-corners
+			gnomeExtensions.caffeine
+			gnomeExtensions.logo-menu
+		];
+	};
+
+	programs = {
+		zsh = {
+			enable = true;
+			enableCompletion = true;
+			syntaxHighlighting.enable = true;
+			autosuggestions = {
+				enable = true;
+				strategy = [ "history" "completion" ];
+			};
+		};
+	};
+}
