@@ -8,7 +8,12 @@ with lib.hm.gvariant;
 			cursor-theme = "Bibata-Modern-Ice";
 			color-scheme = "prefer-dark";
 		};
-
+		"org/gnome/settings-daemon/plugins/power" = {
+			sleep-inactive-ac-type = "nothing";
+		};
+		"org/gnome/desktop/screensaver" = {
+			lock-enabled = false;
+		};
 #----- EXTENSION CONFIGURATION
 # Nothing
 	};
