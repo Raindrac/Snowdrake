@@ -103,22 +103,8 @@
 			packages = [
 				"com.discordapp.Discord"
 				"io.github.alainm23.planify"
-				"org.gnome.Maps"
-				"org.gnome.Calculator"
-				"net.nokyan.Resources"
 				"io.github.nokse22.Exhibit"
 				"io.github.diegopvlk.Cine"
-				"org.gnome.Loupe"
-				"org.gnome.Decibels"
-				"org.gnome.SimpleScan"
-				"org.gnome.Characters"
-				"org.gnome.font-viewer"
-				"org.gnome.baobab"
-				"org.gnome.Calendar"
-				"org.gnome.clocks"
-				"org.gnome.Contacts"
-				"org.gnome.Logs"
-				"org.gnome.Weather"
 				"com.github.neithern.g4music"
 				"org.gnome.World.Secrets"
 				"io.github.mpobaschnig.Vaults"
@@ -142,8 +128,8 @@
 	environment = {
 		gnome.excludePackages = with pkgs; [
 			snapshot
-			gnome-music gnome-maps gnome-calculator gnome-connections gnome-characters decibels gnome-system-monitor gnome-font-viewer gnome-console gnome-calendar gnome-clocks gnome-contacts gnome-logs gnome-weather
-			showtime loupe simple-scan papers seahorse epiphany
+			gnome-music gnome-connections gnome-system-monitor gnome-console
+			showtime seahorse epiphany
 			gnome-tour yelp
 		];
 		
@@ -152,7 +138,7 @@
 			ghostty xwayland-satellite
 
 			#- CLI
-			fastfetch tldr starship git zip
+			fastfetch tldr starship git zip resources baobab
 
 			#- Themes
 			morewaita-icon-theme
