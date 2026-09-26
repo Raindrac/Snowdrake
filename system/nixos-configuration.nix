@@ -154,9 +154,6 @@
 			#- CLI
 			fastfetch tldr starship git zip
 
-			#- Other
-			steam
-
 			#- Themes
 			morewaita-icon-theme
 			
@@ -164,7 +161,6 @@
 			gnomeExtensions.hot-edge
 			gnomeExtensions.rounded-window-corners-reborn
 			gnomeExtensions.vitals
-			gnomeExtensions.night-theme-switcher
 			gnomeExtensions.weather-or-not
 			gnomeExtensions.panel-corners
 			gnomeExtensions.caffeine
@@ -269,7 +265,17 @@
 
 	users.users.Raindrop = {
 		isNormalUser = true;
-		description = "Raindrop";
+		description = "Raindrop - Desktop";
+		extraGroups = [ "networkmanager" "wheel" ];
+		packages = with pkgs; [
+			bibata-cursors
+		];
+		shell = pkgs.zsh;
+	};
+	
+	users.users.Gaming = {
+		isNormalUser = true;
+		description = "Raindrop - Game Mode";
 		extraGroups = [ "networkmanager" "wheel" ];
 		packages = with pkgs; [
 			bibata-cursors

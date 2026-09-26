@@ -1,0 +1,46 @@
+{ config, lib, pkgs, ... }:
+
+with lib.hm.gvariant;
+{
+	dconf.settings = {
+#----- GNOME CONFIGURATION
+		"org/gnome/desktop/interface" = {
+			font-antialiasing = "rgba";
+			font-hinting = "medium";
+			clock-format = "12h";
+			cursor-size = 32;
+			enable-hot-corners = false;
+		};
+		"org/gnome/desktop/peripherals/mouse" = {
+			natural-scroll = true;
+		};
+		"org/gnome/nautilus/preferences" = {
+			click-policy = "single";
+			show-create-link = true;
+			show-delete-permanently = true;
+		};
+		"org/gnome/shell" = {
+			always-show-log-out = true;
+		};
+		"org/gnome/system/location" = {
+			enabled = true;
+		};
+		"org/gnome/TextEditor" = {
+			restore-session = true;
+			tab-width = 4;
+		};
+		
+#----- EXTENSION CONFIGURATION
+		"org/gnome/shell/extensions/medialine" = {
+			max-text-width = 450;
+			panel-index = 2;
+			panel-position = "left";
+		};
+		"org/gnome/shell/extensions/vitals" = {
+			hot-sensors = [ "_memory_usage_" "_processor_usage_" "__temperature_max__" ];
+		};
+		"org/gnome/shell/extensions/weatherornot" = {
+			position = "left";
+		};
+	};
+}

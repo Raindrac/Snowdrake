@@ -17,12 +17,8 @@
 				modules = [
 					nix-flatpak.nixosModules.nix-flatpak
 					home-manager.nixosModules.home-manager
-					{
-						home-manager.useGlobalPkgs = true;
-						home-manager.useUserPackages = true;
-						home-manager.extraSpecialArgs = { inherit inputs; };
-						home-manager.users.Raindrop = ./home/home-configuration.nix;
-					}
+					
+					./home/home-configuration.nix
 					./system/nixos-configuration.nix
 				];
 			};	
