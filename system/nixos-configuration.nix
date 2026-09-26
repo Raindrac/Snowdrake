@@ -150,6 +150,7 @@
 			gnomeExtensions.weather-or-not
 			gnomeExtensions.panel-corners
 			gnomeExtensions.caffeine
+			gnomeExtensions.logo-menu
 		];
 	};
 

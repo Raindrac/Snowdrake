@@ -37,6 +37,13 @@ with lib.hm.gvariant;
 		};
 		
 #----- EXTENSION CONFIGURATION
+		"org/gnome/shell/extensions/Logo-menu" = {
+			hide-forcequit = true;
+			menu-button-icon-image = 23;
+			menu-button-system-monitor = "resources";
+			menu-button-terminal = "ghostty";
+			symbolic-icon = true;
+		};
 		"org/gnome/shell/extensions/medialine" = {
 			max-text-width = 450;
 			panel-index = 2;
