@@ -47,7 +47,7 @@ with lib.hm.gvariant;
 		};
 		"org/gnome/shell/extensions/medialine" = {
 			max-text-width = 450;
-			panel-index = 2;
+			panel-index = 4;
 			panel-position = "left";
 		};
 		"org/gnome/shell/extensions/vitals" = {
