@@ -40,18 +40,20 @@
 	
 	environment = {
 		gnome.excludePackages = with pkgs; [
-			snapshot
 			gnome-music gnome-connections gnome-system-monitor gnome-console
-			showtime seahorse epiphany
 			gnome-tour yelp
+			epiphany showtime seahorse snapshot
 		];
 		
 		systemPackages = with pkgs; [
-			#- Core
-			ghostty xwayland-satellite
-
+			#- Applications
+			ghostty resources baobab
+			
 			#- CLI
-			fastfetch tldr starship git zip resources baobab sl
+			fastfetch tldr starship git zip sl
+			
+			#- System
+			xwayland-satellite
 
 			#- Themes
 			morewaita-icon-theme
