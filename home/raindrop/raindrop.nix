@@ -12,6 +12,8 @@ with lib.hm.gvariant;
 
 	home.packages = with pkgs; [
 		gnomeExtensions.night-theme-switcher
+		gnomeExtensions.hot-edge
+		gnomeExtensions.rounded-window-corners-reborn
 	];
 	
 	services = {

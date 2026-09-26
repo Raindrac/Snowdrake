@@ -144,8 +144,6 @@
 			morewaita-icon-theme
 			
 			#- GNOME Extensions
-			gnomeExtensions.hot-edge
-			gnomeExtensions.rounded-window-corners-reborn
 			gnomeExtensions.vitals
 			gnomeExtensions.weather-or-not
 			gnomeExtensions.panel-corners
