@@ -93,7 +93,12 @@
 			enable = true;
 		};
 	};
-
+	
+	virtualisation = {
+		containers.enable = true;
+		podman.enable = true;
+	};
+	
 	xdg.portal = {
 		enable = true;
 		extraPortals = with pkgs; [

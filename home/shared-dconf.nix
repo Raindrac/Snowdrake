@@ -18,7 +18,7 @@
 			always-show-log-out = true;
 		};
 		"org/gnome/system/location" = {
-			enabled = true;
+			enabled = false;
 		};
 		"org/gnome/TextEditor" = {
 			discover-settings = true;
