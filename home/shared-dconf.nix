@@ -41,7 +41,7 @@
 		};
 		"org/gnome/shell/extensions/medialine" = {
 			max-text-width = 450;
-			panel-index = 4;
+			panel-index = 6;
 			panel-position = "left";
 		};
 		"org/gnome/shell/extensions/vitals" = {
