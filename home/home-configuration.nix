@@ -10,6 +10,7 @@
 		};
 		
 		sharedModules = [
+			inputs.nix-flatpak.homeManagerModules.nix-flatpak
 			./shell.nix
 			./shared-dconf.nix
 			./hidden-icons.nix

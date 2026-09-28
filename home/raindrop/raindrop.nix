@@ -1,25 +1,12 @@
-{ pkgs, ... }:
-
 {
  	imports = [
  		./dconf-raindrop.nix
+ 		./packages-raindrop.nix
 	];
 	
 	home.username = "Raindrop";
 	home.homeDirectory = "/home/Raindrop";
 	home.stateVersion = "26.05"; # Don't touch this unless necessary
-
-	home.packages = with pkgs; [
-		gnomeExtensions.night-theme-switcher
-		gnomeExtensions.hot-edge
-		gnomeExtensions.rounded-window-corners-reborn
-	];
-	
-	services = {
-		rescrobbled = {
-			enable = true;
-		};
-	};
 	
 	xdg.desktopEntries = {
 		cups = {

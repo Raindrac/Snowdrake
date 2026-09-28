@@ -22,18 +22,19 @@
 		
 		flatpak = {
 			enable = true;
+			uninstallUnmanaged = true;
 			packages = [
 				"com.discordapp.Discord"
-				"io.github.alainm23.planify"
 				"io.github.nokse22.Exhibit"
 				"io.github.diegopvlk.Cine"
-				"com.github.neithern.g4music"
 				"org.gnome.World.Secrets"
 				"io.github.mpobaschnig.Vaults"
 				"org.gnome.gitlab.YaLTeR.VideoTrimmer"
 				"com.github.PintaProject.Pinta"
 				"ca.desrt.dconf-editor"
 				"io.github.tanaybhomia.Whisp"
+				"io.github.wartybix.Constrict"
+				"com.github.rafostar.Clapper.Enhancers"
 			];
 		};
 	};
