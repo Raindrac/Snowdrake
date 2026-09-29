@@ -19,6 +19,7 @@
 				"com.github.neithern.g4music"
 				"de.schmidhuberj.tubefeeder"
 				"app.drey.EarTag"
+				"space.f1nn.chorus"
 			];
 		};
 	};
