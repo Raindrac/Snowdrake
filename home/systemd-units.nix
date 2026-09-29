@@ -26,6 +26,7 @@
 				};
 				Service = {
 					Type = "oneshot";
+					#/ AI Start
 					ExecStart = pkgs.writeShellScript "garbage-collector.sh" ''
 						set -eu
 						
@@ -40,6 +41,7 @@
 							echo "Deleted $count items in ''${dir}"
 						done
 					'';
+					#\ AI End
 				};
 			};
 		};

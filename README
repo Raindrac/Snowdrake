@@ -1,0 +1,7 @@
+# AI Usage Policy
+
+LLMs are allowed, but usage is minimal. My intent is to only use them as a fallback tool; e.g. if I fail to see how I could solve something on my own, or if search results on the web come up dry. Furthermore, local LLMs are prioritized over cloud based AI as there are fewer environmental concerns.
+
+My own computer runs on Snowdrake, and having a functional system takes priority over ethical concerns about AI.
+
+All AI-generated code is explicitly denoted in blocks starting with "#/ AI Start" and ending with "#\ AI End".

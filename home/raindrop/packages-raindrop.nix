@@ -18,6 +18,7 @@
 				"io.github.alainm23.planify"
 				"com.github.neithern.g4music"
 				"de.schmidhuberj.tubefeeder"
+				"app.drey.EarTag"
 			];
 		};
 	};

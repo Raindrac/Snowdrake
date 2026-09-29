@@ -4,6 +4,7 @@
 	nixpkgs = {
 		config.allowUnfree = true;
 		#--- TEMPORARY: Workaround for https://github.com/NixOS/nixpkgs/pull/555938
+		#/ AI Start
 		overlays = [
 			(final: prev: {
 				nautilus = prev.nautilus.overrideAttrs (old: {
@@ -11,6 +12,7 @@
 				});
 			})
 		];
+		#\ AI End
 	};
 	
 	services = {
