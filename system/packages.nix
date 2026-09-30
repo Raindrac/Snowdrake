@@ -53,7 +53,7 @@
 			ghostty resources baobab
 			
 			#- CLI
-			fastfetch tldr starship git zip sl
+			fastfetch tldr starship git zip unzip sl usbutils pciutils smartmontools
 			
 			#- System
 			xwayland-satellite
