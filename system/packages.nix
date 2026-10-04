@@ -37,6 +37,7 @@
 				"io.github.tanaybhomia.Whisp"
 				"io.github.wartybix.Constrict"
 				"com.github.rafostar.Clapper.Enhancers"
+				"com.github.ADBeveridge.Raider"
 			];
 		};
 	};
