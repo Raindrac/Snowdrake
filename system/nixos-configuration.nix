@@ -41,8 +41,13 @@
 	networking = {
 		hostName = "Carracosta";
 		networkmanager.enable = true;
+		firewall.allowedTCPPorts = [ 3389 ];
 	};
 
+	systemd.services.gnome-remote-desktop = {
+		wantedBy = [ "graphical.target" ];
+	};
+	
 	security = {
 		rtkit.enable = true;
 	};
@@ -77,7 +82,10 @@
 	#--- Core Services
 		printing.enable = true;
 		gvfs.enable = true;
-		gnome.gnome-keyring.enable = true;
+		gnome = {
+			gnome-keyring.enable = true;
+			gnome-remote-desktop.enable = true;
+		};
 
 		pipewire = {
 			enable = true;
