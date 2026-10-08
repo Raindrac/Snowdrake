@@ -41,15 +41,32 @@
 	networking = {
 		hostName = "Carracosta";
 		networkmanager.enable = true;
-		firewall.allowedTCPPorts = [ 3389 ];
+		firewall = {
+			allowedTCPPorts = [ 3389 ];
+			allowedUDPPorts = [ 9 ];
+		};
+		interfaces = {
+			enp10s0 = {
+				wakeOnLan.enable = true;
+			};
+		};
 	};
 
-	systemd.services.gnome-remote-desktop = {
-		wantedBy = [ "graphical.target" ];
+	systemd.services = {
+		gnome-remote-desktop = {
+			wantedBy = [ "graphical.target" ];
+		};
+		gnome-remote-desktop-configuration = {
+			serviceConfig.Environment = [
+				"PATH=/run/wrappers/bin:/run/current-system/sw/bin:/run/current-system/profiles/per-user/root/bin"
+				"SHELL=/run/current-system/sw/bin/bash"
+			];
+		};
 	};
 	
 	security = {
 		rtkit.enable = true;
+		polkit.enable = true;
 	};
 
 	#--- Hardware
