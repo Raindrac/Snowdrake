@@ -38,6 +38,7 @@
 				"io.github.wartybix.Constrict"
 				"com.github.rafostar.Clapper.Enhancers"
 				"com.github.ADBeveridge.Raider"
+				"com.github.tchx84.Flatseal"
 			];
 		};
 	};
