@@ -56,15 +56,16 @@
 		gnome-remote-desktop = {
 			wantedBy = [ "graphical.target" ];
 		};
+		
+		#--- TEMPORARY: Workaround for https://github.com/NixOS/nixpkgs/issues/535360
+		#/ AI Start
 		gnome-remote-desktop-configuration = {
-			#--- TEMPORARY: Workaround for https://github.com/NixOS/nixpkgs/issues/535360
-			#/ AI Start
 			serviceConfig.Environment = [
 				"PATH=/run/wrappers/bin:/run/current-system/sw/bin:/run/current-system/profiles/per-user/root/bin"
 				"SHELL=/run/current-system/sw/bin/bash"
 			];
-			#\ AI End
 		};
+		#\ AI End
 	};
 	
 	security = {
