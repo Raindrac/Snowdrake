@@ -27,6 +27,7 @@
 			enable = true;
 		};
 		consoleLogLevel = 3;
+		kernel.sysctl."kernel.yama.ptrace_scope" = 1; # Limit ptrace scope to parent/child for security
 		kernelPackages = pkgs.linuxPackages_latest;
 		kernelParams = [
 			"quiet"
@@ -37,7 +38,7 @@
 		];
 		loader.timeout = 0;
 	};
-
+	
 	networking = {
 		hostName = "Carracosta";
 		networkmanager.enable = true;
@@ -57,7 +58,7 @@
 	security = {
 		polkit.enable = true;
 	};
-	
+
 	#--- Hardware
 	hardware = {
 		graphics = {
