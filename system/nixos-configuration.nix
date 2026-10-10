@@ -53,27 +53,11 @@
 			};
 		};
 	};
-
-	systemd.services = {
-		gnome-remote-desktop = {
-			wantedBy = [ "graphical.target" ];
-		};
-		
-		#--- TEMPORARY: Workaround for https://github.com/NixOS/nixpkgs/issues/535360
-		#/ AI Start
-		gnome-remote-desktop-configuration = {
-			serviceConfig.Environment = [
-				"PATH=/run/wrappers/bin:/run/current-system/sw/bin:/run/current-system/profiles/per-user/root/bin"
-				"SHELL=/run/current-system/sw/bin/bash"
-			];
-		};
-		#\ AI End
-	};
 	
 	security = {
 		polkit.enable = true;
 	};
-
+	
 	#--- Hardware
 	hardware = {
 		graphics = {
@@ -88,7 +72,8 @@
 		uinput.enable = true; # Necessary for Steam Input
 		steam-hardware.enable = true;
 	};
-
+	
+#----- SERVICES
 	services = {
 		udev = {
 			#/ AI Start
@@ -100,8 +85,7 @@
 			'';
 			#\ AI End
 		};
-		
-	#--- Core Services
+
 		printing.enable = true;
 		gvfs.enable = true;
 		gnome = {
@@ -135,6 +119,23 @@
 		extraPortals = with pkgs; [
 			xdg-desktop-portal-gtk
 		];
+	};
+	
+	#--- GNOME Remote Desktop
+	systemd.services = {
+		gnome-remote-desktop = {
+			wantedBy = [ "graphical.target" ];
+		};
+		
+		#--- TEMPORARY: Workaround for https://github.com/NixOS/nixpkgs/issues/535360
+		#/ AI Start
+		gnome-remote-desktop-configuration = {
+			serviceConfig.Environment = [
+				"PATH=/run/wrappers/bin:/run/current-system/sw/bin:/run/current-system/profiles/per-user/root/bin"
+				"SHELL=/run/current-system/sw/bin/bash"
+			];
+		};
+		#\ AI End
 	};
 	
 #----- TIME AND LOCALE
