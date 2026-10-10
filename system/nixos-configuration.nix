@@ -44,8 +44,8 @@
 		nftables.enable = true;
 		firewall = {
 			enable = true;
-			allowedTCPPorts = [ 3389 3390 ];
-			allowedUDPPorts = [ 9 ];
+			allowedTCPPorts = [ 3389 3390 ]; # GNOME Remote Desktop Ports
+			allowedUDPPorts = [ 9 ]; # Wake On LAN Ports
 		};
 		interfaces = {
 			enp10s0 = {
@@ -79,14 +79,14 @@
 	hardware = {
 		graphics = {
 			enable = true;
-			enable32Bit = true;
+			enable32Bit = true; # Necessary for Steam
 			extraPackages = with pkgs; [
 				libglvnd
 			];
 		};
 		enableRedistributableFirmware = true;
 		cpu.amd.updateMicrocode = true;
-		uinput.enable = true;
+		uinput.enable = true; # Necessary for Steam Input
 		steam-hardware.enable = true;
 	};
 
@@ -113,8 +113,7 @@
 		pipewire = {
 			enable = true;
 			alsa.enable = true;
-			# Suggested by the NixOS wiki, but is this necessary on a 64-bit system?
-			alsa.support32Bit = true;
+			alsa.support32Bit = true; # Suggested by the NixOS wiki, but is this necessary on a 64-bit system?
 			pulse.enable = true;
 		};
 
