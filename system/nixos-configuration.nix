@@ -41,8 +41,10 @@
 	networking = {
 		hostName = "Carracosta";
 		networkmanager.enable = true;
+		nftables.enable = true;
 		firewall = {
-			allowedTCPPorts = [ 3389 ];
+			enable = true;
+			allowedTCPPorts = [ 3389 3390 ];
 			allowedUDPPorts = [ 9 ];
 		};
 		interfaces = {
