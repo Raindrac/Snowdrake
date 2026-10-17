@@ -52,7 +52,7 @@
 		
 		systemPackages = with pkgs; [
 			#- Applications
-			ghostty nautilus-python resources baobab
+			ghostty nautilus-python resources baobab telegram-desktop
 			
 			#- CLI
 			fastfetch tldr starship git zip unzip sl usbutils pciutils smartmontools ffmpeg ripgrep
