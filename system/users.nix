@@ -4,6 +4,7 @@
 	users.users = {
 		Raindrop = {
 			isNormalUser = true;
+			linger = true;
 			description = "Raindrop - Desktop";
 			extraGroups = [ "networkmanager" "wheel" ];
 			packages = with pkgs; [
