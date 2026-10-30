@@ -26,6 +26,7 @@
 				"io.gitlab.adhami3310.Converter"
 				"org.gnome.gitlab.somas.Apostrophe"
 				"org.libreoffice.LibreOffice"
+				"org.gnome.Boxes"
 			];
 		};
 	};
