@@ -53,6 +53,11 @@
 						installation_mode = "force_installed";
 						updates_disabled = false;
 					};
+					"addon@darkreader.org" = {
+						install_url = moz "darkreader";
+						installation_mode = "force_installed";
+						updates_disabled = false;
+					};
 				};
 			};
 			preferences = {
