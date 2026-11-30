@@ -65,7 +65,7 @@
 			enable = true;
 			enable32Bit = true; # Necessary for Steam
 			extraPackages = with pkgs; [
-				libglvnd
+				libglvnd # Forgot what this is for lol
 			];
 		};
 		enableRedistributableFirmware = true;
