@@ -32,7 +32,7 @@
 				"org.gnome.World.Secrets"
 				"io.github.mpobaschnig.Vaults"
 				"org.gnome.gitlab.YaLTeR.VideoTrimmer"
-				"com.github.PintaProject.Pinta"
+				"org.gimp.GIMP"
 				"ca.desrt.dconf-editor"
 				"io.github.tanaybhomia.Whisp"
 				"io.github.wartybix.Constrict"
