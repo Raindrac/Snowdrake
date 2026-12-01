@@ -56,6 +56,18 @@
 	
 	security = {
 		polkit.enable = true;
+		#/ AI Start
+		# TEMP: GDM 51.2 gates CreateRemoteDisplay on this action; GRD 51.0 doesn't ship the grant. (Same rule GRD 51.1 ships — can be removed once nixpkgs bumps GRD to 51.1.)
+		polkit.extraConfig = ''
+			polkit.addRule(function(action, subject) {
+				if (action.id === "org.gnome.displaymanager.displayfactory.manage-user-displays" &&
+						subject.user === "gnome-remote-desktop" &&
+						subject.system_unit === "gnome-remote-desktop.service")
+					return polkit.Result.YES;
+				return polkit.Result.NOT_HANDLED;
+			});
+		'';
+		#\ AI End
 	};
 
 	#--- Hardware
