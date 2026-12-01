@@ -112,6 +112,12 @@
 	virtualisation = {
 		containers.enable = true;
 		podman.enable = true;
+		#/ AI Start
+		# TEMP: crun 1.31 (in 26.11) fails `exec` under the user manager with EACCES on /proc/self/oom_score_adj (containers/crun#2466). Use 1.27.1.
+		podman.package = pkgs.podman.override {
+			crun = inputs.nixpkgs-temp.legacyPackages.x86_64-linux.crun;
+		};
+		#\ AI End
 	};
 	
 	xdg.portal = {

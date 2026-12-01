@@ -3,6 +3,11 @@
 
 	inputs = {
 		nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
+		#/ AI Start
+		# TEMP: workaround for containers/crun#2466 (crun 1.31 exec EACCES) — remove once fixed upstream
+		nixpkgs-temp.url = "github:NixOS/nixpkgs/nixos-26.05";
+		#\ AI End
+
 		disko.url = "github:nix-community/disko/master";
 		nix-flatpak.url = "github:gmodena/nix-flatpak/?ref=v0.8.0";
 		home-manager.url = "github:nix-community/home-manager/release-26.11";
