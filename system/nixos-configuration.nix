@@ -20,7 +20,6 @@
 			efi.canTouchEfiVariables = true;
 		};
 		initrd = {
-			verbose = false;
 			kernelModules = [ "amdgpu" ];
 		};
 		plymouth = {

@@ -2,10 +2,10 @@
 	description = "NixOS Core Flake";
 
 	inputs = {
-		nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+		nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
 		disko.url = "github:nix-community/disko/master";
-		nix-flatpak.url = "github:gmodena/nix-flatpak/?ref=v0.7.0";
-		home-manager.url = "github:nix-community/home-manager/release-26.05";
+		nix-flatpak.url = "github:gmodena/nix-flatpak/?ref=v0.8.0";
+		home-manager.url = "github:nix-community/home-manager/release-26.11";
 		home-manager.inputs.nixpkgs.follows = "nixpkgs";
 	};
 
