@@ -59,6 +59,7 @@
 			gnomeExtensions.panel-corners
 			gnomeExtensions.caffeine
 			gnomeExtensions.logo-menu
+			gnomeExtensions.medialine
 		];
 	};
 
