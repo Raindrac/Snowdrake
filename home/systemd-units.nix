@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ pkgs, lib, ... }:
 
 {
 	systemd.user = {
@@ -43,6 +43,20 @@
 					'';
 					#\ AI End
 				};
+			};
+			
+			"rescrobbled" = {
+				Unit = {
+					Description = "Rescrobbled daemon";
+					After = [ "graphical-session.target" ];
+					PartOf = [ "graphical-session.target" ];
+				};
+				Service = {
+					#/ AI Start
+					ExecStart = lib.getExe pkgs.rescrobbled;
+					#\ AI End
+				};
+				Install.WantedBy = [ "graphical-session.target" ];
 			};
 		};
 	};

@@ -8,10 +8,6 @@
 	];
 	
 	services = {
-		rescrobbled = {
-			enable = true;
-		};
-		
 		flatpak = {
 			uninstallUnmanaged = true;
 			packages = [
