@@ -11,7 +11,7 @@
 			};
 			#\ AI End
 		})
-		gamescope mangohud protonplus
+		gamescope protonplus
 		inputs.scopebuddy.packages.${pkgs.stdenv.hostPlatform.system}.default
 	];
 	
