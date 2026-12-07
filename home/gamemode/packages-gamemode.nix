@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ inputs, pkgs, ... }:
 
 {
 	home.packages = with pkgs; [
@@ -12,6 +12,7 @@
 			#\ AI End
 		})
 		gamescope mangohud protonplus
+		inputs.scopebuddy.packages.${pkgs.stdenv.hostPlatform.system}.default
 	];
 	
 	services = {
