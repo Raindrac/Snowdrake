@@ -13,6 +13,7 @@
 		})
 		gamescope protonplus
 		inputs.scopebuddy.packages.${pkgs.stdenv.hostPlatform.system}.default
+		gnomeExtensions.no-overview
 	];
 	
 	services = {
