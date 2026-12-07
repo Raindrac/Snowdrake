@@ -4,9 +4,12 @@
 	home.packages = with pkgs; [
 		(steam.override {
 			extraArgs = "-pipewire";
-			extraProfile = ''
-			export LD_PRELOAD="${pkgs.pkgsi686Linux.extest}/lib/libextest.so:$LD_PRELOAD"
-			'';
+			# Inject extest into Steam
+			#/ AI Start
+			extraEnv = {
+				LD_PRELOAD = "${pkgs.extest}/lib/libextest.so";
+			};
+			#\ AI End
 		})
 		gamescope mangohud protonplus
 	];
