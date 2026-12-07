@@ -1,12 +1,14 @@
 { pkgs, ... }:
 
 {
+	users.groups.shared = { };
+	
 	users.users = {
 		Raindrop = {
 			isNormalUser = true;
 			linger = true;
 			description = "Raindrop - Desktop";
-			extraGroups = [ "networkmanager" "wheel" ];
+			extraGroups = [ "networkmanager" "wheel" "shared" ];
 			packages = with pkgs; [
 				bibata-cursors
 			];
@@ -16,7 +18,7 @@
 		Gaming = {
 			isNormalUser = true;
 			description = "Raindrop - Game Mode";
-			extraGroups = [ "networkmanager" "wheel" ];
+			extraGroups = [ "networkmanager" "wheel" "shared" ];
 			packages = with pkgs; [
 				bibata-cursors
 			];
