@@ -45,7 +45,10 @@
 		nftables.enable = true;
 		firewall = {
 			enable = true;
-			allowedTCPPorts = [ 3389 3390 11434 ]; # GNOME Remote Desktop Ports
+			allowedTCPPorts = [
+				3389 3390 # GNOME Remote Desktop Ports
+				11434 # Local LLM Portal
+			];
 			allowedUDPPorts = [ 9 ]; # Wake On LAN Ports
 		};
 		interfaces = {
