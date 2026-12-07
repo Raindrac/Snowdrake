@@ -5,6 +5,7 @@
 		gnomeExtensions.night-theme-switcher
 		gnomeExtensions.hot-edge
 		gnomeExtensions.rounded-window-corners-reborn
+		aseprite
 	];
 	
 	services = {
