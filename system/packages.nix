@@ -86,7 +86,10 @@
 				};
 				extraArgs = "-pipewire";
 			};
-			extraPackages = with pkgs; [ gamescope inputs.scopebuddy.packages.${pkgs.stdenv.hostPlatform.system}.default ];
+			extraPackages = with pkgs; [
+				gamescope gamescope-wsi
+				inputs.scopebuddy.packages.${pkgs.stdenv.hostPlatform.system}.default
+			];
 			extraCompatPackages = with pkgs; [ proton-ge-bin ];
 			extest.enable = true;
 			remotePlay.openFirewall = true;
