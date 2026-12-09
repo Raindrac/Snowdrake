@@ -24,6 +24,7 @@
 				"org.gnome.gitlab.somas.Apostrophe"
 				"org.libreoffice.LibreOffice"
 				"org.gnome.Boxes"
+				"de.wwwtech.gitte"
 			];
 		};
 	};
