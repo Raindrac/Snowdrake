@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ inputs, pkgs, ... }:
 
 {
 	nixpkgs = {
@@ -10,6 +10,7 @@
 			core-apps.enable = true;
 			core-developer-tools.enable = false;
 			games.enable = false;
+			
 		};
 		
 		flatpak = {
@@ -47,6 +48,9 @@
 			#- CLI
 			fastfetch tldr starship git zip unzip sl usbutils pciutils smartmontools ffmpeg ripgrep
 			
+			#- Gaming Tools
+			protonplus
+			
 			#- System
 			xwayland-satellite
 
@@ -73,5 +77,23 @@
 				strategy = [ "history" "completion" ];
 			};
 		};
+		steam = {
+			enable = true;
+			package = pkgs.steam.override {
+				extraProfile = ''
+					export XCURSOR_THEME="Bibata-Modern-Ice"
+					export XCURSOR_PATH="${pkgs.bibata-cursors}/share/icons''${XCURSOR_PATH:+:$XCURSOR_PATH}"
+				'';
+				extraEnv = {
+					XCURSOR_SIZE = 48;
+				};
+				extraArgs = "-pipewire";
+			};
+			extraPackages = with pkgs; [ gamescope inputs.scopebuddy.packages.${pkgs.stdenv.hostPlatform.system}.default ];
+			extraCompatPackages = with pkgs; [ proton-ge-bin ];
+			extest.enable = true;
+			remotePlay.openFirewall = true;
+			localNetworkGameTransfers.openFirewall = false;
+		};	
 	};
 }

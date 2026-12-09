@@ -86,7 +86,6 @@
 		enableRedistributableFirmware = true;
 		cpu.amd.updateMicrocode = true;
 		uinput.enable = true; # Necessary for Steam Input
-		steam-hardware.enable = true;
 	};
 	
 #----- SERVICES
