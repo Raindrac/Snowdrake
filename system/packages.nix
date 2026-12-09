@@ -47,10 +47,7 @@
 			
 			#- CLI
 			fastfetch tldr starship git zip unzip sl usbutils pciutils smartmontools ffmpeg ripgrep
-			
-			#- Gaming Tools
-			protonplus
-			
+
 			#- System
 			xwayland-satellite
 
