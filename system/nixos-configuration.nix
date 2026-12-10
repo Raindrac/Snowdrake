@@ -90,17 +90,6 @@
 	
 #----- SERVICES
 	services = {
-		udev = {
-			#/ AI Start
-			extraRules = ''
-				# Keychron HIDRaw access
-				SUBSYSTEM=="hidraw", SUBSYSTEMS=="usb", ATTRS{idVendor}=="3434", MODE="0660", TAG+="uaccess"
-				# STMicroelectronics fallback
-				SUBSYSTEM=="usb", ATTRS{idVendor}=="0483", ATTRS{idProduct}=="df11", MODE="0660", TAG+="uaccess"
-			'';
-			#\ AI End
-		};
-
 		printing.enable = true;
 		gvfs.enable = true;
 		gnome = {
