@@ -137,7 +137,7 @@
 			wantedBy = [ "graphical.target" ];
 		};
 		
-		#--- TEMPORARY: Workaround for https://github.com/NixOS/nixpkgs/issues/535360
+		#--- TEMP: Workaround for https://github.com/NixOS/nixpkgs/issues/535360
 		#/ AI Start
 		gnome-remote-desktop-configuration = {
 			serviceConfig.Environment = [
