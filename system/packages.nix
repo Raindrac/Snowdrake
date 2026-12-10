@@ -82,7 +82,7 @@
 					export XCURSOR_PATH="${pkgs.bibata-cursors}/share/icons''${XCURSOR_PATH:+:$XCURSOR_PATH}"
 				'';
 				extraEnv = {
-					XCURSOR_SIZE = 48;
+					XCURSOR_SIZE = 64;
 				};
 				extraArgs = "-pipewire";
 			};
