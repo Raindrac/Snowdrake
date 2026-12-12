@@ -49,6 +49,7 @@
 			fastfetch tldr starship git zip unzip sl usbutils pciutils smartmontools ffmpeg ripgrep
 
 			#- System
+			mutter # Explictly declaring mutter adds gdctl to PATH
 			xwayland-satellite
 
 			#- Themes
