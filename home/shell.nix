@@ -2,6 +2,14 @@
 
 {
 	programs = {
+		ghostty = {
+			enable = true;
+			settings = {
+				theme = "dark:Adwaita Dark,light:Adwaita";
+				background-opacity = 0.8;
+				command = "zsh --login --interactive";
+			};
+		};
 		zsh = {
 			enable = true;
 			initContent = ''
