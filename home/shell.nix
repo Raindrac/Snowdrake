@@ -19,6 +19,10 @@
 		};
 		atuin = {
 			enable = true;
+			settings = {
+				enter_accept = true;
+				records = true;
+			};
 		};
 	};
 }
