@@ -12,6 +12,7 @@
 		sharedModules = [
 			inputs.nix-flatpak.homeManagerModules.nix-flatpak
 			./shell.nix
+			./dotfiles.nix
 			./shared-dconf.nix
 			./hidden-icons.nix
 			./systemd-units.nix
