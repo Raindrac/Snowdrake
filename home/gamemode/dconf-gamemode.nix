@@ -12,6 +12,16 @@
 			lock-enabled = false;
 		};
 #----- EXTENSION CONFIGURATION
-# Nothing
+		"org/gnome/shell" = {
+			enabled-extensions = [
+				"panel-corners@aunetx"
+				"weatherornot@somepaulo.github.io"
+				"caffeine@patapon.info"
+				"Vitals@CoreCoding.com"
+				"logomenu@aryan_k"
+				"medialine@funinkina.co.in"
+				"no-overview@fthx"
+			];
+		};
 	};
 }
