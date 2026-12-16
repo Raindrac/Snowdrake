@@ -22,6 +22,7 @@
 				"medialine@funinkina.co.in"
 				"no-overview@fthx"
 			];
+			disable-user-extensions = false;
 		};
 	};
 }
