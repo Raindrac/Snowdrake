@@ -30,6 +30,8 @@
 			];
 			shell = pkgs.zsh;
 		};
+		
+		syncthing.extraGroups = [ "shared" ];
 	};
 }
 

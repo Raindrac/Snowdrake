@@ -145,6 +145,11 @@
 				"SHELL=/run/current-system/sw/bin/bash"
 			];
 		};
+		
+		#\ AI End
+		# Ensures correct permissions with files created by Syncthing
+		#/ AI Start
+		syncthing.serviceConfig.UMask = "002";
 		#\ AI End
 	};
 	

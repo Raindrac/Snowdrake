@@ -32,6 +32,11 @@
 				"com.github.tchx84.Flatseal"
 			];
 		};
+		
+		syncthing = {
+			enable = true;
+			openDefaultPorts = true;
+		};
 	};
 	
 	environment = {
