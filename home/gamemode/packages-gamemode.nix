@@ -4,6 +4,7 @@
 	home.packages = with pkgs; [
 		gnomeExtensions.no-overview
 		dolphin-emu
+		steam-rom-manager
 	];
 	
 	services = {
