@@ -3,6 +3,7 @@
 {
 	home.packages = with pkgs; [
 		gnomeExtensions.no-overview
+		dolphin-emu
 	];
 	
 	services = {
