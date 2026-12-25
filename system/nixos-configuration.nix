@@ -34,6 +34,7 @@
 			"splash"
 			"udev.log_level=3"
 			"amdgpu.sg_display=0"
+			"amdgpu.runpm=0" # Workaround for various amdgpu issues
 			"systemd.show_status=auto"
 		];
 		loader.timeout = 0;
