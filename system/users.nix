@@ -12,6 +12,7 @@
 				"networkmanager" "wheel"
 				"shared" # Grants group access to shared home folders
 				"uinput" # Used for permissionless Steam Controller input
+				"systemd-journal" # sudo-less system journal access for automation
 			];
 			packages = with pkgs; [
 				bibata-cursors
